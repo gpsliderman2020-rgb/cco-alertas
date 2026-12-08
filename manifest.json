@@ -1,0 +1,11 @@
+{
+  "name": "CCO Liderman · Alertas",
+  "short_name": "CCO Alertas",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#070d16",
+  "theme_color": "#070d16",
+  "icons": [
+    { "src": "icono.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
